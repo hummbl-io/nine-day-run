@@ -6,4 +6,4 @@ This public repository is an intentional anchor. It currently holds only this re
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE). Copyright 2026 HUMMBL.
+Apache-2.0. See [LICENSE](LICENSE). Copyright 2026 Reuben Bowlby.
